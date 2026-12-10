@@ -1,0 +1,6 @@
+{
+  "name": "RESCUE AI",
+  "description": "Intelligent Emergency Response & Supply Chain Coordination Platform with multi-agent collaboration, route optimization, and AI command center.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
